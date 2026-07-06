@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Board
+comment1.params=numOfColumns\ numOfRows
+comment1.target=Board(int,\ int)
+comment10.params=i\ j\ val
+comment10.target=void\ setSpot(int,\ int,\ java.lang.String)
+comment11.params=
+comment11.target=boolean\ isFull()
+comment12.params=g2d
+comment12.target=void\ draw(java.awt.Graphics2D)
+comment2.params=
+comment2.target=java.lang.String[][]\ getSpots()
+comment3.params=
+comment3.target=int\ getSpotWidth()
+comment4.params=
+comment4.target=int\ getSpotHeight()
+comment5.params=
+comment5.target=int\ getNumOfRows()
+comment6.params=
+comment6.target=int\ getNumOfColumns()
+comment7.params=row\ col
+comment7.target=java.lang.String\ getSpot(int,\ int)
+comment8.params=col\ player
+comment8.target=int\ placeChip(int,\ java.lang.String)
+comment9.params=
+comment9.target=int\ getOpenCount()
+numComments=13

@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Winner
+comment0.text=\n\ Write\ a\ description\ of\ class\ Winner\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=b
+comment1.target=java.lang.String\ checkWinner(Board)
+comment2.params=a\ b\ c\ d
+comment2.target=boolean\ allEqual(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment3.params=b
+comment3.target=int\ openSpots(java.lang.String[][])
+numComments=4

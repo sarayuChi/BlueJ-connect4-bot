@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Connect4
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=g2d
+comment2.target=void\ drawPerFrame(java.awt.Graphics2D)
+comment3.params=g2d
+comment3.target=void\ drawGame(java.awt.Graphics2D)
+comment4.params=g2d
+comment4.target=void\ drawHumanWon(java.awt.Graphics2D)
+comment5.params=g2d
+comment5.target=void\ drawAIWon(java.awt.Graphics2D)
+comment6.params=g2d
+comment6.target=void\ drawTie(java.awt.Graphics2D)
+comment7.params=b
+comment7.target=void\ printBoard(java.lang.String[][])
+numComments=8
